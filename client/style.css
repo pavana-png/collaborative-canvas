@@ -1,0 +1,108 @@
+/* Reset and layout */
+html, body {
+  height: 100%;
+  margin: 0;
+  background: #f7f9fc;
+  font-family: 'Segoe UI', Roboto, sans-serif;
+  overflow: hidden;
+}
+
+
+#canvas {
+  transition: background-color 0.3s ease;
+}
+#canvas.cleared {
+  background-color: #f0f0f0;
+}
+
+/* Common gradient bar style for header and toolbar */
+h2, #toolbar {
+  background: linear-gradient(90deg, #6a11cb, #2575fc);
+  color: white;
+}
+
+/* Heading styling */
+/* h2 {
+  text-align: center;
+  font-size: 1.8rem;
+  font-weight: bold;
+  background: transparent;;
+  padding: 14px;
+  border: none;
+  border-radius: 0;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+} */
+
+h2{
+    margin:0;
+    padding:14px;
+    font-size:1.8rem;
+    font-weight:bold;
+    background: transparent;
+}
+
+/* Toolbar styling (now visually connected) */
+#toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+  margin: 0;
+  border-top: 1px solid rgba(255,255,255,0.15);
+}
+
+
+#toolbar > div {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+/* Buttons */
+#toolbar button {
+  background: rgba(255, 255, 255, 0.15);
+  border: none;
+  border-radius: 6px;
+  padding: 6px 12px;
+  color: white;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+#toolbar button:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: scale(1.05);
+}
+
+/* Inputs */
+#toolbar input[type="color"],
+#toolbar input[type="range"] {
+  cursor: pointer;
+  accent-color: #2575fc;
+}
+#toolbar input[type="color"] {
+  border: none;
+  width: 40px;
+  height: 30px;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+/* Canvas */
+#canvas {
+  flex: 1;
+  background: white;
+  display: block;
+  width: 100%;
+  height: calc(100vh - 60px);
+  cursor: crosshair;
+  box-shadow: inset 0 0 15px rgba(0,0,0,0.05);
+}
+
+/* Online users count */
+#users {
+  font-weight: bold;
+  background: rgba(255,255,255,0.2);
+  padding: 4px 10px;
+  border-radius: 6px;
+}
